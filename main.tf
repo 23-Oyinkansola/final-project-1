@@ -28,7 +28,7 @@ module "s3" {
 }
 
 module "iam" {
-  source        = "./modules/IAm"
+  source        = "./modules/IAM"
   project_name  = var.project_name
   s3_bucket_arn = module.s3.bucket_arn
 }
