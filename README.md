@@ -31,7 +31,6 @@ Finally, I set up GitHub Actions for CI/CD. Whenever I push to main, it runs ter
 - Run terraform apply and type yes to confirm.
 - Since I built this on Free Tier, I ran terraform destroy once I finished testing, so nothing kept running and costing money.
 
-
 # Challenges Encountered
 I ran into a lot of real errors while building this:
 - I accidentally duplicated some resources (like a subnet or an Auto Scaling Group written twice), which Terraform rejected until I found and removed the duplicate
